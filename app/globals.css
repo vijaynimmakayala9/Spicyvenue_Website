@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@media (max-width: 767px) {
+  html,
+  body,
+  #mobile-nav nav {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  #mobile-nav nav::-webkit-scrollbar {
+    display: none;
+  }
+}
